@@ -1,6 +1,6 @@
-![Hutan taiga dan sungai di Minecraft](https://upload.wikimedia.org/wikipedia/commons/c/ca/Minecraft_-_Taiga.jpg)
+![Rumah di hutan sakura Minecraft](./image.png)
 
-<sub>Screenshot oleh [Xbox México](https://commons.wikimedia.org/wiki/File:Minecraft_-_Taiga.jpg) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)</sub>
+(https://creativecommons.org/licenses/by/3.0/)</sub>
 
 # Halo, aku Mumtaz 👋
 
