@@ -1,7 +1,5 @@
 ![Rumah di hutan sakura Minecraft](./image.png)
 
-(https://creativecommons.org/licenses/by/3.0/)</sub>
-
 # Halo, aku Mumtaz 👋
 
 Aku junior full-stack dev. Seneng ngoprek web, mulai dari tampilan sampai bagian belakangnya. Nek lagi kepikiran ide, biasanya tak cobain dulu di repo kecil.
