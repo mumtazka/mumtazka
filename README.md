@@ -1,19 +1,19 @@
-# Halo, gue Mumtaz 👋
+![Mumtaz di dunia Minecraft saat senja, dengan hutan pinus, sungai, dan rumah kecil](./minecraft-overworld.svg)
 
-Gue junior full-stack dev yang suka ngulik dari tampilan web sampai logika di belakangnya. GitHub ini tempat gue nyimpen portofolio, proyek sampingan, dan eksperimen kecil buat nyoba ide baru.
+# Halo, aku Mumtaz 👋
 
-[🌐 Portofolio](https://mumtazka.netlify.app) · [🧱 Semua repositori](https://github.com/mumtazka?tab=repositories)
+Aku junior full-stack dev. Seneng ngoprek web, mulai dari tampilan sampai bagian belakangnya. Nek lagi kepikiran ide, biasanya tak cobain dulu di repo kecil.
+
+[Portofolioku](https://mumtazka.netlify.app) · [Delok kabeh repo](https://github.com/mumtazka?tab=repositories)
 
 ## 🧰 Inventory
 
-| Yang gue pakai | Contohnya di GitHub |
-| --- | --- |
-| **HTML & JavaScript** | Portofolio dan eksperimen web |
-| **TypeScript** | Proyek seperti [modul](https://github.com/mumtazka/modul) dan [pickle](https://github.com/mumtazka/pickle) |
-| **Shell & Jupyter Notebook** | Skrip [shulker-shell](https://github.com/mumtazka/shulker-shell) dan [analisis data kelompok](https://github.com/mumtazka/print-group-3org) |
+- **HTML & JavaScript** buat portofolio dan eksperimen web.
+- **TypeScript** tak pakai di [modul](https://github.com/mumtazka/modul) sama [pickle](https://github.com/mumtazka/pickle).
+- **Shell & Jupyter Notebook** tak pakai buat [shulker-shell](https://github.com/mumtazka/shulker-shell) dan [analisis data kelompok](https://github.com/mumtazka/print-group-3org).
 
-## 🗺️ Jelajahi proyek gue
+## Proyek sing tak gawe
 
-- [**Portofolio**](https://mumtazka.netlify.app) — tempat kenalan dan lihat karya gue.
-- [**eksperimen**](https://github.com/mumtazka/eksperimen) — tempat nyoba ide dengan JavaScript.
-- [**mc**](https://github.com/mumtazka/mc) — salah satu proyek JavaScript gue.
+- [Portofolio](https://mumtazka.netlify.app) buat kenalan dan delok hasil garapanku.
+- [eksperimen](https://github.com/mumtazka/eksperimen) isine percobaan kecil pakai JavaScript.
+- [mc](https://github.com/mumtazka/mc) salah siji proyek JavaScript-ku.
