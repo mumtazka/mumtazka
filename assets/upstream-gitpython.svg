@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="105" viewBox="0 0 540 105" role="img" aria-labelledby="t d">
+  <title id="t">GitPython #2382 · merged</title>
+  <desc id="d">Remove quadratic index pruning.</desc>
+  <style>
+    .bit { animation: signal 1.2s ease-in-out 0.18s 3; }
+    @keyframes signal { 0%, 100% { opacity: .85; } 50% { opacity: .20; } }
+    @media (prefers-reduced-motion: reduce) { .bit { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="panel" x2="1" y2=".65"><stop stop-color="#242b32"/><stop offset=".52" stop-color="#1d242c"/><stop offset="1" stop-color="#295c63"/></linearGradient>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#9ee3d7" opacity=".2"/></pattern>
+  </defs>
+  <rect x=".5" y=".5" width="539" height="104" rx="17" fill="url(#panel)" stroke="#58616b"/>
+  <path d="M16 13h8m-8 0v8M523 91h-8m8 0v-8" fill="none" stroke="#9ee3d7" stroke-opacity=".55" stroke-linecap="round"/>
+  <rect x="361" y="36" width="95" height="61" rx="10" fill="url(#dots)"/>
+  <rect x="366" y="42" width="80" height="48" rx="10" fill="#18212b" fill-opacity=".64" stroke="#9ee3d7" stroke-opacity=".33"/>
+  <g fill="none" stroke="#9ee3d7" color="#9ee3d7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M394 51v24m0-7c0-9 26-4 26-15m0 21h9"/><circle cx="394" cy="50" r="4"/><circle cx="394" cy="78" r="4"/><circle cx="421" cy="52" r="4"/><circle class="bit" cx="428" cy="74" r="3" fill="currentColor" stroke="none"/></g>
+  <text x="28" y="29" fill="#9ee3d7" font-family="monospace" font-size="12" font-weight="600" letter-spacing="1">PYTHON / PERFORMANCE</text>
+  <text x="26" y="61" fill="#f2f5f9" font-family="system-ui,sans-serif" font-size="27" font-weight="720">GitPython</text>
+  <text x="28" y="85" fill="#ccd4dc" font-family="system-ui,sans-serif" font-size="16">Remove quadratic index pruning.</text>
+  <rect x="424" y="12" width="91" height="19" rx="9.5" fill="#141c23" fill-opacity=".8" stroke="#9ee3d7" stroke-opacity=".37"/>
+  <circle cx="437" cy="21.5" r="2.6" fill="#9ee3d7"/>
+  <text x="446" y="25" fill="#9ee3d7" font-family="monospace" font-size="10.5" font-weight="700" letter-spacing="1.15">MERGED</text>
+  <text x="470" y="62" fill="#f1eef5" font-family="monospace" font-size="12">#2382</text>
+  <path d="M480 78h25m-5-5 5 5-5 5" fill="none" stroke="#9ee3d7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

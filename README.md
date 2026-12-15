@@ -7,15 +7,12 @@ eYo check out my desktop, twin
 
 ## Open-source contributions
 
-![Upstream log, an animated Git branch diagram](./assets/upstream-log.svg)
+<sub>DESKTOP, TOOLS &amp; WORKFLOWS / SELECTED MERGES</sub>
 
-**Selected merges**
+[![Metrolist #6134 (merged): Pin the miniplayer in Hyprland.](./assets/upstream-metrolist.svg)](https://github.com/MetrolistGroup/Metrolist/pull/6134)
 
-- **[Metrolist #6134](https://github.com/MetrolistGroup/Metrolist/pull/6134)** · Desktop / Hyprland<br>
-  Pin the music miniplayer so it stays within reach while switching between windows.
-- **[GitPython #2382](https://github.com/gitpython-developers/GitPython/pull/2382)** · Python / Performance<br>
-  Avoid quadratic directory pruning in `IndexFile.add()`.
-- **[GitHub Spec Kit #5841](https://github.com/github/spec-kit/pull/5841)** · CLI / Workflows<br>
-  Preserve bracketed step IDs like `review[qa]` in workflow status.
+[![GitPython #2382 (merged): Remove quadratic index pruning.](./assets/upstream-gitpython.svg)](https://github.com/gitpython-developers/GitPython/pull/2382)
 
-[Browse all merged PRs →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Amumtazka)
+[![GitHub Spec Kit #5841 (merged): Keep bracketed IDs in CLI status.](./assets/upstream-spec-kit.svg)](https://github.com/github/spec-kit/pull/5841)
+
+[See all merged PRs →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Amumtazka)
