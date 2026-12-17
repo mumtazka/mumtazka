@@ -9,6 +9,8 @@ eYo check out my desktop, twin
 
 <sub>DESKTOP, TOOLS &amp; WORKFLOWS / SELECTED MERGES</sub>
 
+[![Metrolist #6283 (merged): Built-in playlist labels follow the app language.](./assets/upstream-metrolist-localization.svg)](https://github.com/MetrolistGroup/Metrolist/pull/6283)
+
 [![Metrolist #6134 (merged): Pin the miniplayer in Hyprland.](./assets/upstream-metrolist.svg)](https://github.com/MetrolistGroup/Metrolist/pull/6134)
 
 [![GitPython #2382 (merged): Remove quadratic index pruning.](./assets/upstream-gitpython.svg)](https://github.com/gitpython-developers/GitPython/pull/2382)
